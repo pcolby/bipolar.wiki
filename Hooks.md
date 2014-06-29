@@ -16,6 +16,8 @@ Each file contains the raw POST data - which in the case of Polar FlowSync, is b
 3. Copy the new `Qt5Network.dll` file into that directory.
 4. Restart Polar FlowSync.
 
+Or see the temporary [install.cmd](../../blob/master/hook/qt/install.cmd) script for inspiration.
+
 ### Removal
 1. Copy the backed-up DLL (from step #2 of the installation) back to `Qt5Network.dll`.
 2. Restart Polar FlowSync.
