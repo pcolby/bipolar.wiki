@@ -4,5 +4,15 @@ _coming soon..._
 Presumably this is the activity-tracker data (ie from accelerometers).
 
 ## Training Sessions
-URLs:
-_coming soon..._
+
+URL|Data|Notes
+---|----|-----
+/v2/users/<uid>/training-sessions/create|
+/v2/users/<uid>/training-sessions/<tid>/exercises/create|
+/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/samples|
+/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/statistics|
+/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/route|
+/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/zones|
+/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/rrsamples|
+/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/laps|
+/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/autolaps|
