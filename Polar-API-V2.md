@@ -4,6 +4,7 @@ _coming soon..._
 Presumably this is the activity-tracker data (ie from accelerometers).
 
 ## Training Sessions
+This table is just a summary.  See sub-sections for more detail (where known).
 
 URL|Data|Notes
 ---|----|-----
@@ -17,3 +18,9 @@ URL|Data|Notes
 `/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/laps`| Unknown. | Presumably manual lap data.
 `/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/autolaps`| Unknown. | Presumably automatic lap data.
 others | | This is all I've seen so far, but I don't have, for example, foot-pod and bike sensors.
+
+### Routes
+
+### RR Samples
+
+_etc._
