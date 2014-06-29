@@ -23,6 +23,20 @@ This is all I've seen so far, but I don't have, for example, foot-pod and bike s
 ### Routes
 Tip: `cat training-sessions-route-file | gunzip | protoc --decode_raw`
 
+Field Tag|Field Name|Field Type|Example
+---------------------------------------
+9 | UTC Timestamp? | Nested | See embedded fields.
+9:1 | Datestamp? | Nested | See embedded fields.
+9:1:1 | Year | | `2014`
+9:1:2 | Month | | `6`
+9:1:3 | Day | | `23
+9:2 | Time of day? | | See embedded fields.
+9:2:1 | Hour | | `21`
+9:2:2 | Minutes | | `6`
+9:2:3 | Seconds? | | `14`
+9:2:4 | ??? | Always `0`? | `0`
+9:3 | ??? | Always `1`? | `1`
+
 ### RR Samples
 
 _etc._
