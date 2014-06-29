@@ -8,7 +8,7 @@ FlowSync POSTs to several URLs - the drop-in replacement DLL only records data f
 
 POST data is logged in an `export` directory, under the writable `QStandardPaths::DataLocation` location - typically something like `C:\Uses\<user>\AppData\Local\Polar\PolarFlowSync\export`.  Each file is named the same as the POST URL path, but with unsafe characters (such as `/`) replaced with `-` instead.  So, for example, a POST to a URL like: `www.remotepolar.com/v2/users/1234567/training-sessions/23456789/exercises/34567890/autolaps` will result in a file like: `C:\Uses\<user>\AppData\Local\Polar\PolarFlowSync\export\v2-users-1234567-training-sessions-23456789-exercises-34567890-autolaps`.
 
-Each file contains the raw POST data - which in the case of Polar FlowSync, is binary Google Protocol Buffers data (see [Polar API V2](../Polar API V2)).
+Each file contains the raw POST data - which in the case of Polar FlowSync, is binary Google Protocol Buffers data (see [Polar API V2](Polar API V2)).
 
 ### Installation
 1. Locate the Polar FlowSync installation; eg `C:\Program Files (x86)\Polar\Polar FlowSync\`.
