@@ -21,7 +21,7 @@ URL|Data|Notes
 This is all I've seen so far, but I don't have, for example, foot-pod and bike sensors.
 
 ### Routes
-Tip: `cat training-sessions-route-file | protoc --decode_raw`
+Tip: `cat training-sessions-route-file | gunzip | protoc --decode_raw`
 
 ### RR Samples
 
