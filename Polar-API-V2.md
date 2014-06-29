@@ -17,7 +17,8 @@ URL|Data|Notes
 `/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/rrsamples`| Unknown. | Presumably heart rate variability (aka "RR variability") data.
 `/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/laps`| Unknown. | Presumably manual lap data.
 `/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/autolaps`| Unknown. | Presumably automatic lap data.
-others | | This is all I've seen so far, but I don't have, for example, foot-pod and bike sensors.
+
+This is all I've seen so far, but I don't have, for example, foot-pod and bike sensors.
 
 ### Routes
 
