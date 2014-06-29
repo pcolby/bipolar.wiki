@@ -2,7 +2,7 @@
 
 Polar FlowSync uses LGPL Qt libraries for (among other things) network communications. To get access to these communications, Bipolar provides its own replacement Qt5Network.dll which is a drop-in replacement for the one that ships with FlowSync. This drop-in replacement DLL extends the `QNetworkAccessManager::post` function to record POST data to files. 
 
-### Which Data / Where?
+### What Data / Where?
 
 FlowSync POSTs to several URLs - the drop-in replacement DLL only records data for those containing the `training-sessions` string, so for example, login requests are not logged.
 
