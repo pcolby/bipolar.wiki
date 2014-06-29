@@ -24,3 +24,11 @@ There doesn't look to be any location data in the file, but the performance data
   }
 }
 ```
+
+***
+
+Indeed, does look promising (for public activities as least).
+
+Any idea what the second value in each array is?  That is, the `null`, `0`, `0` values after the timestamps?
+
+Now to figure out how to get a feed of a user's public activities...
