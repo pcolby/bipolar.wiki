@@ -7,7 +7,7 @@ Presumably this is the activity-tracker data (ie from accelerometers).
 
 URL|Data|Notes
 ---|----|-----
-/v2/users/<uid>/training-sessions/create|
+`/v2/users/<uid>/training-sessions/create`|
 /v2/users/<uid>/training-sessions/<tid>/exercises/create|
 /v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/samples|
 /v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/statistics|
