@@ -7,12 +7,13 @@ Presumably this is the activity-tracker data (ie from accelerometers).
 
 URL|Data|Notes
 ---|----|-----
-`/v2/users/<uid>/training-sessions/create`|
-/v2/users/<uid>/training-sessions/<tid>/exercises/create|
-/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/samples|
-/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/statistics|
-/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/route|
-/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/zones|
-/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/rrsamples|
-/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/laps|
-/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/autolaps|
+`/v2/users/<uid>/training-sessions/create`| Unknown. Probably some basic session properties such as datetime. | Presumably creates a new training session. |
+`/v2/users/<uid>/training-sessions/<tid>/exercises/create`| Unknown. | Presumably adds an exercise (such as running, riding or swimming) to this training session. |
+`/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/samples`| Unknown. |
+`/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/statistics`| Unknown. |
+`/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/route`| GPS data? | Presumably GPS waypoints. |
+`/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/zones`| Unknown. | Presumably time spent in user-selected HR zones? |
+`/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/rrsamples`| Unknown. | Presumably heart rate variability (aka "RR variability") data.
+`/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/laps`| Unknown. | Presumably manual lap data.
+`/v2/users/<uid>/training-sessions/<tid>/exercises/<eid>/autolaps`| Unknown. | Presumably automatic lap data.
+others | | This is all I've seen so far, but I don't have, for example, foot-pod and bike sensors.
