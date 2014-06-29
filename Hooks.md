@@ -19,3 +19,6 @@ Each file contains the raw POST data - which in the case of Polar FlowSync, is b
 ### Removal
 1. Copy the backed-up DLL (from step #2 of the installation) back to `Qt5Network.dll`.
 2. Restart Polar FlowSync.
+
+## Polar WebSync
+Polar WebSync also uses LGPL Qt libraries for network communications, though it uses Qt 4.6.x instead of Qt 5.1.x.  The same hook process as used above will probably work for WebSync, but as WebSync has built-in support for exporting HRM/GPX files, its a lower priority.
