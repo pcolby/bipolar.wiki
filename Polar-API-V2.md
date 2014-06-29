@@ -24,7 +24,7 @@ This is all I've seen so far, but I don't have, for example, foot-pod and bike s
 Tip: `cat training-sessions-route-file | gunzip | protoc --decode_raw`
 
 Field Tag|Field Name|Field Type|Example
----------------------------------------
+---------|----------|----------|-------
 9 | UTC Timestamp? | Nested | See embedded fields.
 9:1 | Datestamp? | Nested | See embedded fields.
 9:1:1 | Year | | `2014`
