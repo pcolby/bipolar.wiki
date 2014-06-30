@@ -36,7 +36,7 @@ Field Tag|Field Name|Field Type|Example / Notes
 9:1 | Datestamp? | Nested | See embedded fields.
 9:1:1 | Year | | `2014`
 9:1:2 | Month | | `6`
-9:1:3 | Day | | `23
+9:1:3 | Day | | `23`
 9:2 | Time of day? | | See embedded fields.
 9:2:1 | Hour | | `21`
 9:2:2 | Minutes | | `6`
