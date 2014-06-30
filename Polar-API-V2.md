@@ -21,7 +21,9 @@ URL|Data|Notes
 This is all I've seen so far, but I don't have, for example, foot-pod and bike sensors.
 
 ### Routes
-Tip: `cat training-sessions-route-file | gunzip | protoc --decode_raw`
+Tip: `cat training-sessions-route-file | gunzip | protoc --decode_raw` (decode binary protobuf message)
+
+Tip: ``echo -e `echo '\200}...\001' | sed -e 's/\\\/\\\0/g'` | hexdump -C`` (convert escaped binary `protoc` strings into raw binary bytes)
 
 Field Tag|Field Name|Field Type|Example / Notes
 ---------|----------|----------|---------------
