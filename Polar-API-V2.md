@@ -30,8 +30,8 @@ Field Tag|Field Name|Field Type|Example / Notes
 1 | ??? | Binary string | Could be GPS points, altitude, etc?
 2 | ??? | Binary string | Could be GPS points, altitude, etc?
 3 | ??? | Binary string | Could be GPS points, altitude, etc?
-4 | ??? | Binary string | Could be GPS points, altitude, etc?
-5 | ??? | Binary string | Could be GPS points, altitude, etc?
+4 | ??? | Binary string | Little entropy.
+5 | ??? | Binary string | Very little entropy.
 9 | UTC Timestamp? | Nested | See embedded fields.
 9:1 | Datestamp? | Nested | See embedded fields.
 9:1:1 | Year | | `2014`
