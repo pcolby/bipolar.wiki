@@ -48,4 +48,6 @@ Field Tag|Field Name|Field Type|Example / Notes
 
 ### RR Samples
 
-_etc._
+Field Tag|Field Name|Field Type|Example / Notes
+---------|----------|----------|---------------
+1 | ??? | Binary string | Looks like the only protobuf field used for rrsamples.
