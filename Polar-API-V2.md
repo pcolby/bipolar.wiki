@@ -29,7 +29,7 @@ It appears that a number of the fields that repeat, are 15-samples per fields, r
 
 Field Tag|Field Name|Field Type|Example / Notes
 ---------|----------|----------|---------------
-1 | ??? | Embedded protobuf message encoded as a binary string | Both tags and values look to be serialy increasing. Values start around 0, increase by 2000 each time, and end at around the total duration in milliseconds, so probably something specifying the time offsets of the other samples. Not sure what the tags relate to though. Every third byte almost the same for each field; serially increasing between fields.
+1 | ??? | Binary string | Looks like 15 protobuf varints, corresponding to per-second offsets? Presumably to tell the offset of the other data (eg to allow for paused sessions?).
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc?
 3 | ??? | Binary string | Could be GPS points, altitude, etc?  Does not appear to be embedded protobuf.
 4 | ??? | 15-byte binary string | Typically 80 to 95?  Tends not to jump around much.  Goes up, and down. Might be altitude, or temperature?
