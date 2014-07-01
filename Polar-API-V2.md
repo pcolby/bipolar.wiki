@@ -32,7 +32,7 @@ Field Tag|Field Name|Field Type|Example / Notes
 1 | ??? | Binary string | Looks like 15 protobuf varints, corresponding to per-second offsets? Presumably to tell the offset of the other data (eg to allow for paused sessions?).
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc?
 3 | ??? | Binary string | Could be GPS points, altitude, etc?  Does not appear to be embedded protobuf.
-4 | ??? | 15-byte binary string | Typically 80 to 95?  Tends not to jump around much.  Goes up, and down. Might be altitude, or temperature?
+4 | ??? | 15-byte binary string | Typically 80 to 95?  Tends not to jump around much.  Goes up, and down. Might be altitude, or temperature?  It seems to generally correlate with altitude, assuming the website is doing some hefty smoothing.
 5 | ??? | 15-byte binary string | Typically 8 to 9. Possibly the number of satellites contributing to the current GPS fix?
 9 | UTC Timestamp | `PbSystemDateTime` | See embedded fields.
 9:1 | `date` | `PbDate` | See embedded fields.
