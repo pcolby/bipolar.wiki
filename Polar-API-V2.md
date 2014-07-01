@@ -33,7 +33,7 @@ Field Tag|Field Name|Field Type|Example / Notes
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc?
 3 | ??? | Binary string | Could be GPS points, altitude, etc?  Does not appear to be embedded protobuf.
 4 | ??? | String | Little entropy.  Seems to always be printable ASCII. eg `xxxxxxxxxxxzzzz`
-5 | ??? | Embedded protobuf message encoded as a binary string | Very little entropy.  eg 8 x `1: 8`  Possibly the number of satellites contributing to the current GPS fix?
+5 | ??? | Binary string | Very little entropy.  eg 15 x 8 ~ 10  Possibly the number of satellites contributing to the current GPS fix?
 9 | UTC Timestamp | `PbSystemDateTime` | See embedded fields.
 9:1 | `date` | `PbDate` | See embedded fields.
 9:1:1 | `year` | `uint32` | `2014`
