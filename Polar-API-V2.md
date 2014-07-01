@@ -34,7 +34,7 @@ Field Tag|Field Name|Field Type|Example / Notes
 1:71625 | Duration? | Number | Total duration in milliseconds.
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc?
 3 | ??? | Binary string | Could be GPS points, altitude, etc?  Does not appear to be embedded protobuf.
-4 | ??? | 15-byte binary string | Typically 88 to 94?
+4 | ??? | 15-byte binary string | Typically 80 to 95?  Tends not to jump around much.  Goes up, and down. Might be altitude, or temperature?
 5 | ??? | 15-byte binary string | Typically 8 to 9. Possibly the number of satellites contributing to the current GPS fix?
 9 | UTC Timestamp | `PbSystemDateTime` | See embedded fields.
 9:1 | `date` | `PbDate` | See embedded fields.
