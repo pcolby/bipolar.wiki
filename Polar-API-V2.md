@@ -25,6 +25,8 @@ Tip: `cat training-sessions-route-file | gunzip | protoc --decode_raw` (decode b
 
 Tip: ``echo -e `echo '\200}...\001' | sed -e 's/\\\/\\\0/g'` | hexdump -C`` (convert escaped binary `protoc` strings into raw binary bytes)
 
+It appears that a number of the fields that repeat, are 15-samples per fields, repeated as many times as necessary to make 15 * n = total duration in seconds (the last field may be less than 15 samples).  Hence, they look to be per-second measures (might change if the sample rate is adjusted on the watch itself).
+
 Field Tag|Field Name|Field Type|Example / Notes
 ---------|----------|----------|---------------
 1 | ??? | Embedded protobuf message encoded as a binary string | Both tags and values look to be serialy increasing. Values start around 0, increase by 2000 each time, and end at around the total duration in milliseconds, so probably something specifying the time offsets of the other samples. Not sure what the tags relate to though.
@@ -32,8 +34,8 @@ Field Tag|Field Name|Field Type|Example / Notes
 1:71625 | Duration? | Number | Total duration in milliseconds.
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc?
 3 | ??? | Binary string | Could be GPS points, altitude, etc?  Does not appear to be embedded protobuf.
-4 | ??? | String | Little entropy.  Seems to always be printable ASCII. eg `xxxxxxxxxxxzzzz`
-5 | ??? | Binary string | Very little entropy.  eg 15 x 8 ~ 10  Possibly the number of satellites contributing to the current GPS fix?
+4 | ??? | 15-byte binary string | Typically 88 to 94?
+5 | ??? | 15-byte binary string | Typically 8 to 9. Possibly the number of satellites contributing to the current GPS fix?
 9 | UTC Timestamp | `PbSystemDateTime` | See embedded fields.
 9:1 | `date` | `PbDate` | See embedded fields.
 9:1:1 | `year` | `uint32` | `2014`
