@@ -27,7 +27,7 @@ Tip: ``echo -e `echo '\200}...\001' | sed -e 's/\\\/\\\0/g'` | hexdump -C`` (con
 
 Field Tag|Field Name|Field Type|Example / Notes
 ---------|----------|----------|---------------
-1 | ??? | Binary string | Could be GPS points, altitude, etc? Field tag also gets repeated at the end, with nested values.
+1 | ??? | Embedded protobuf message encoded as a binary string | Both tags and values look to be serialy increasing. Values start around 0, increase by 2000 each time, and end at around the total duration in milliseconds, so probably something specifying the time offsets of the other samples. Not sure what the tags relate to though.
 1:71375 | Duration? | Number | Slightly less (2 seconds) than total duration in milliseconds.
 1:71625 | Duration? | Number | Total duration in milliseconds.
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc?
