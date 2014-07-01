@@ -32,7 +32,7 @@ Field Tag|Field Name|Field Type|Example / Notes
 1:71625 | Duration? | Number | Total duration in milliseconds.
 2 | ??? | Embedded protobuf message encoded as a binary string | Could be GPS points, altitude, etc?
 3 | ??? | Binary string | Could be GPS points, altitude, etc?
-4 | ??? | Binary string | Little entropy.
+4 | ??? | String | Little entropy.  Seems to always be printable ASCII. eg `xxxxxxxxxxxzzzz`
 5 | ??? | Embedded protobuf message encoded as a binary string | Very little entropy.  eg 8 x `1: 8`
 9 | UTC Timestamp? | Nested | See embedded fields.
 9:1 | Datestamp? | Nested | See embedded fields.
