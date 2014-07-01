@@ -34,17 +34,17 @@ Field Tag|Field Name|Field Type|Example / Notes
 3 | ??? | Binary string | Could be GPS points, altitude, etc?  Does not appear to be embedded protobuf.
 4 | ??? | String | Little entropy.  Seems to always be printable ASCII. eg `xxxxxxxxxxxzzzz`
 5 | ??? | Embedded protobuf message encoded as a binary string | Very little entropy.  eg 8 x `1: 8`
-9 | UTC Timestamp? | Nested | See embedded fields.
-9:1 | Datestamp? | Nested | See embedded fields.
-9:1:1 | Year | | `2014`
-9:1:2 | Month | | `6`
-9:1:3 | Day | | `23`
-9:2 | Time of day? | | See embedded fields.
-9:2:1 | Hour | | `21`
-9:2:2 | Minutes | | `6`
-9:2:3 | Seconds? | | `14`
-9:2:4 | ??? | Always `0`? | `0`
-9:3 | ??? | Always `1`? | `1`
+9 | UTC Timestamp | `PbSystemDateTime` | See embedded fields.
+9:1 | `date` | `PbDate` | See embedded fields.
+9:1:1 | `year` | `uint32` | `2014`
+9:1:2 | `month` | `uint32` | `6`
+9:1:3 | `day` | `uint32` | `23`
+9:2 | `time` | `PbTime` | See embedded fields.
+9:2:1 | `hour` | `uint32` | `21`
+9:2:2 | `minute` | `uint32` | `6`
+9:2:3 | `seconds` | `uint32` | `14`
+9:2:4 | `millis` | `uint32` | `0`
+9:3 | `trusted` | `bool` | Always `1` for V800?
 
 ### RR Samples
 
