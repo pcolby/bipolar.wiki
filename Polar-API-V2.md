@@ -32,7 +32,7 @@ Field Tag|Field Name|Field Type|Example / Notes
 1 | ??? | 15 tagless varints | Per-second offsets, in milliseconds. Presumably to describe the time-based offset of the other data-points (eg to allow for paused sessions).
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc? Possibly as an array of protobuf varints.
 3 | ??? | Binary string | Could be GPS points, altitude, etc? Possibly as an array of protobuf varints.
-4 | ??? | 15 tagless *signed* varints | Altitude, in meters (does this depend on metric vs imperial settings?)
+4 | ??? | 15 tagless **signed** varints | Altitude, in meters (does this depend on metric vs imperial settings?)
 5 | ??? | 15 tagless varints | Typically 8 to 12. Possibly the number of satellites contributing to the current GPS fix?
 9 | UTC Timestamp | `PbSystemDateTime` | See embedded fields.
 9:1 | `date` | `PbDate` | See embedded fields.
