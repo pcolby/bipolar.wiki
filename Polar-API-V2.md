@@ -29,7 +29,7 @@ It appears that a number of the fields that repeat, are 15-samples per fields, r
 
 Field Tag|Field Name|Field Type|Example / Notes
 ---------|----------|----------|---------------
-1 | ??? | Binary string | Looks like 15 protobuf varints, corresponding to per-second offsets? Presumably to tell the offset of the other data (eg to allow for paused sessions?).
+1 | ??? | Binary string | 15 tagless protobuf varints, corresponding to per-second offsets, in milliseconds. Presumably to describe the time-based offset of the other data-points (eg to allow for paused sessions).
 2 | ??? | Embedded protobuf message encoded as a binary string? | Could be GPS points, altitude, etc? Possibly as an array of protobuf varints.
 3 | ??? | Binary string | Could be GPS points, altitude, etc? Possibly as an array of protobuf varints.
 4 | ??? | 15-byte binary string | Typically 80 to 95?  Tends not to jump around much.  Goes up, and down. Might be altitude, or temperature?  It seems to generally correlate with altitude, assuming the website is doing some hefty smoothing.
