@@ -9,6 +9,6 @@ Extension|Who uses it?
 [Strava] General GPX Extension|[Strava]
 
 [Cluetrust GPX Extension]: http://www.cluetrust.com/Schemas/gpxdata10.xsd "ClueTrust GPX Extension"
-[Garmin GPX Extension v3]: http://www8.garmin.com/xmlschemas/GpxExtensionsv3.xsd "Garmin GPX Extension v3]
+[Garmin GPX Extension v3]: http://www8.garmin.com/xmlschemas/GpxExtensionsv3.xsd "Garmin GPX Extension v3"
 [Garmin TrackPoint Extension v1]: http://www8.garmin.com/xmlschemas/TrackPointExtensionv1.xsd "Garmin TrackPoint Extension v1"
 [Strava]: http://strava.github.io/api/v3/uploads/ "Strava Uploads V3 API"
