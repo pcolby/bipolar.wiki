@@ -1,4 +1,12 @@
 ### Extensions
 This section documents known GPX extensions, which Bipolar may or may not use at some point to include additional information not specifically covered by the base GPX data format.
 
-_nothing yet..._
+Extension|Who uses it?
+---------|------------
+[Cluetrust GPX Extension]|[Strava]
+[Garmin TrackPoint Extension]|[Strava]
+[Strava] General GPX Extension|[Strava]
+
+[Cluetrust GPX Extension]: http://www.cluetrust.com/Schemas/gpxdata10.xsd "ClueTrust GPX Extension"
+[Strava]: http://strava.github.io/api/v3/uploads/ "Strava Uploads V3 API"
+[Garmin TrackPoint Extension]: http://www8.garmin.com/xmlschemas/TrackPointExtensionv1.xsd "Garmin TrackPoint Extension v1"
