@@ -4,7 +4,7 @@ This section documents known TCX extensions, which Bipolar may or may not use at
 Extension|Who uses it?
 ---------|------------
 [Garmin Activity Extension v1]|???
-[Garmin Activity Extension v2]|[Strava](`runcadence` and `watts` only)
+[Garmin Activity Extension v2]|[Strava] \(`runcadence` and `watts` only)
 [Garmin Course Extension v1]|???
 
 #### Footpod
