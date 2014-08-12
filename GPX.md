@@ -4,7 +4,7 @@ This section documents known GPX extensions, which Bipolar may or may not use at
 Extension|What's Covered|Who uses it?|Bipolar Status|Examples
 ---------|--------------|------------|--------------|--------
 [Cluetrust GPX Extension]|Heart rate, cadence, temperature, distance, sensor, run summary, lap |[Strava]|Will implement|
-[Garmin Acceleration Extension v1]|Horizontal, vertical and depth acceleration |???|Will implement if such data is ever available to Bipolar.|
+[Garmin Acceleration Extension v1]|Horizontal, vertical and depth acceleration |???|Will implement horizontal acceleration.|
 [Garmin GPX Extension v3]|Proximity, temperature, depth, display mode, address information|???|Will implement a subset|
 [Garmin TrackPoint Extension v1]|Temperature, depth, heartrate, cadence |[Strava]|Will implement|
 [Strava] General GPX Extension|Cadence, distance, heartrate, power|[Strava]|Will implement|
