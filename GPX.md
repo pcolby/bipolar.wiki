@@ -3,11 +3,11 @@ This section documents known GPX extensions, which Bipolar may or may not use at
 
 Extension|What's Covered|Who uses it?|Bipolar Status|Examples
 ---------|--------------|------------|--------------|--------
-[Cluetrust GPX Extension]|???|[Strava]
-[Garmin Acceleration Extension v1]|???|???
-[Garmin GPX Extension v3]|???|???
-[Garmin TrackPoint Extension v1]|???|[Strava]
-[Strava] General GPX Extension|???|[Strava]
+[Cluetrust GPX Extension]|Heart rate, cadence, temperature, distance, sensor, run summary, lap |[Strava]|Will implement|
+[Garmin Acceleration Extension v1]|Horizontal, vertical and depth acceleration |???|Will implement if such data is ever available to Bipolar.|
+[Garmin GPX Extension v3]|Proximity, temperature, depth, display mode, address information|???|Will implement a subset|
+[Garmin TrackPoint Extension v1]|Temperature, depth, heartrate, cadence |[Strava]|Will implement|
+[Strava] General GPX Extension|Cadence, distance, heartrate, power|[Strava]|Will implement|
 
 [Cluetrust GPX Extension]: http://www.cluetrust.com/Schemas/gpxdata10.xsd "ClueTrust GPX Extension"
 [Garmin Acceleration Extension v1]: http://www8.garmin.com/xmlschemas/AccelerationExtensionv1.xsd "Garmin Acceleration Extension v1"
