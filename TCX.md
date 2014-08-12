@@ -5,7 +5,7 @@ Extension|What's Covered|Who uses it?|Bipolar Status|Examples
 ---------|--------------|------------|--------------|--------
 [Garmin Activity Extension v1]|Speed, run cadence, source sensor |???|Will implement|[Forerunner50FirstExample.tcx]
 [Garmin Activity Extension v2]|Speed, run cadence, power, cadence sensor |[Strava] \(`runcadence` and `watts` only)|Will implement|
-[Garmin Course Extension v1]||Average power|???|Will implement|
+[Garmin Course Extension v1]|Average power|???|Will implement|
 
 [Forerunner50FirstExample.tcx]: http://developer.garmin.com/schemas/tcx/v2/samples/device/forerunner/50/Forerunner50FirstExample.tcx
 [Garmin Activity Extension v1]: http://www8.garmin.com/xmlschemas/ActivityExtensionv1.xsd "Garmin Activity Extension v2"
