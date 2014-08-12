@@ -7,9 +7,6 @@ Extension|What's Covered|Who uses it?|Examples
 [Garmin Activity Extension v2]|????|[Strava] \(`runcadence` and `watts` only)
 [Garmin Course Extension v1]|???|???
 
-#### Footpod
-Some footpod-related extension is used in [Forerunner50FirstExample.tcx](http://developer.garmin.com/schemas/tcx/v2/samples/device/forerunner/50/Forerunner50FirstExample.tcx).
-
 [Forerunner50FirstExample.tcx]: http://developer.garmin.com/schemas/tcx/v2/samples/device/forerunner/50/Forerunner50FirstExample.tcx
 [Garmin Activity Extension v1]: http://www8.garmin.com/xmlschemas/ActivityExtensionv1.xsd "Garmin Activity Extension v2"
 [Garmin Activity Extension v2]: http://www8.garmin.com/xmlschemas/ActivityExtensionv2.xsd "Garmin Activity Extension v2"
