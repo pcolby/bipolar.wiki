@@ -1,4 +1,13 @@
-## Format Syntax
+## Filename Extensions
+
+Extension|File Format
+---------|-----------
+`.gpx`|GPX
+`.hrm`|HRM with interval-based samples, including all available data.|
+`.rr.hrm`|HRM with R-R data only.|
+`.tcx`|TCX
+
+## Filename Format Syntax
 
 Expression(s)|Output|Example(s)
 -------------|------|----------
