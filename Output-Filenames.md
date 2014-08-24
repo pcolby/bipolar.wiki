@@ -1,3 +1,5 @@
+## Format Syntax
+
 Expression(s)|Output|Example(s)
 -------------|------|----------
 `$baseName`|The training session's base name.|`v2-users-123-training-sessions-456`
