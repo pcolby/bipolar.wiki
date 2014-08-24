@@ -3,7 +3,7 @@
 Extension|File Format
 ---------|-----------
 `.gpx`|GPX
-`.hrm`|HRM with interval-based samples, including all available data.|
+`.hrm`|HRM with interval-based samples, including all available data types.|
 `.rr.hrm`|HRM with R-R data only.|
 `.tcx`|TCX
 
