@@ -71,5 +71,6 @@ Value|Sport
 71|Off-road duathlon
 82|Multisport
 83|Other indoor
+103|Pool swimming
 
 Theses appear to correlate with the sport types used in the v2 training-session-create requests.
