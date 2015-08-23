@@ -16,9 +16,8 @@ A basic example for building on a typical GNU / Linux operating systems:
 ```bash
 mkdir -p <build-directory>
 pushd <build-directory>
-qmake -r -Wall -Wlogic -Wparser CONFIG+=debug_and_release <source-directory>
-make all
-make check
+qmake -r -Wall -Wlogic -Wparser <source-directory>
+make && make check
 popd
 ```
 For a more-advanced example, have a look at the [.travis.yml](https://github.com/pcolby/bipolar/blob/master/.travis.yml) configuration.  Unfortunately that example mixes both Linux (Ubuntu) and OSX implementations ([Travis CI](https://travis-ci.org/) currently only supports one configuration file for both), so that does make it a little unnecessarily complex.
@@ -28,10 +27,8 @@ A basic example for building on MacOS:
 ```bash
 mkdir -p <build-directory>
 pushd <build-directory>
-qmake -r -Wall -Wlogic -Wparser CONFIG+=debug_and_release <source-directory>
-make all
-make check
-make -C pkg/osx dmg
+qmake -r -Wall -Wlogic -Wparser <source-directory>
+make && make check && make -C pkg/osx dmg
 popd
 ```
 For a more-advanced example, have a look at the [.travis.yml](https://github.com/pcolby/bipolar/blob/master/.travis.yml) configuration.  Unfortunately that example mixes both Linux (Ubuntu) and OSX implementations ([Travis CI](https://travis-ci.org/) currently only supports one configuration file for both), so that does make it a little unnecessarily complex.
@@ -44,8 +41,8 @@ A basic example for building on Windows, using MinGW:
 ```sh
 mkdir -p <build-directory>
 pushd <build-directory>
-qmake -r -Wall -Wlogic -Wparser CONFIG+=debug_and_release <source-directory>
-mingw32-make.exe all
+qmake -r -Wall -Wlogic -Wparser <source-directory>
+mingw32-make.exe
 mingw32-make.exe check
 mingw32-make.exe -C pkg/nsis nsis
 popd
@@ -57,8 +54,8 @@ A basic example for building on Windows, using MSVC:
 ```sh
 mk <build-directory>
 pushd <build-directory>
-qmake -r -Wall -Wlogic -Wparser CONFIG+=debug_and_release <source-directory>
-nmake.exe all
+qmake -r -Wall -Wlogic -Wparser <source-directory>
+nmake.exe
 nmake.exe check
 pushd pkg/nsis
 namke.exe nsis
