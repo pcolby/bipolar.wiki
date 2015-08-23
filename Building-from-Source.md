@@ -50,6 +50,8 @@ mingw32-make.exe check
 mingw32-make.exe -C pkg/nsis nsis
 popd
 ```
+For a more-advanced example, have a look at the [.appveyor.yml](https://github.com/pcolby/bipolar/blob/master/.appveyor.yml) configuration.  That example mixes both MinGW and MSVC implementations, so that does make it a little more complex.
+
 ### MSVC
 A basic example for building on Windows, using MSVC:
 ```sh
@@ -63,3 +65,4 @@ namke.exe nsis
 popd
 popd
 ```
+For a more-advanced example, have a look at the [.appveyor.yml](https://github.com/pcolby/bipolar/blob/master/.appveyor.yml) configuration.  That example mixes both MinGW and MSVC implementations, so that does make it a little more complex.
