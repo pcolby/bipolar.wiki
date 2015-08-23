@@ -57,7 +57,7 @@ pushd <build-directory>
 qmake -r -Wall -Wlogic -Wparser <source-directory>
 nmake.exe
 nmake.exe check
-pushd pkg/nsis
+pushd pkg\nsis
 namke.exe nsis
 popd
 popd
