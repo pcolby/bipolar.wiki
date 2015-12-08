@@ -74,3 +74,10 @@ Value|Sport
 103|Pool swimming
 
 Theses appear to correlate with the sport types used in the v2 training-session-create requests.
+
+Hint:
+```sh
+sed -nre \
+  's|^<option value=([0-9]+)>([^<]+)</option>$|        map.insert(\1, TCX_); // \2|p' profile.html | \
+  sort -k 1.20n -u
+```
