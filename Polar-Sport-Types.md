@@ -71,7 +71,43 @@ Value|Sport
 71|Off-road duathlon
 82|Multisport
 83|Other indoor
+84|Orienteering
+85|Ski orienteering
+86|Mountain bike orienteering
+87|Biathlon
+88|Sailing
+89|Wheelchair racing
+90|Disc golf
+91|Table tennis
+92|Ultra running
+94|Climbing (indoor)
+95|Kayaking
+96|Canoeing
+100|Kitesurfing
+101|Windsurfing
+102|Surfing
 103|Pool swimming
+104|Finnish baseball
+105|Open water swimming
+107|Wakeboarding
+108|Water skiing
+109|Boxing
+110|Kickboxing
+112|Telemark skiing
+113|Backcountry skiing
+114|Gymnastics
+115|Judo
+116|Snowshoe trekking
+117|Indoor rowing
+118|Spinning
+119|Street
+120|Latin
+121|Show
+122|Ballet
+123|Jazz
+124|Modern
+125|Ballroom
+126|Core
 
 Theses appear to correlate with the sport types used in the v2 training-session-create requests.
 
