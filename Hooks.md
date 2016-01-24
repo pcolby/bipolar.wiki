@@ -22,5 +22,12 @@ Or see the temporary [install.cmd](../blob/master/hook/qt/install.cmd) script fo
 1. Copy the backed-up DLL (from step #2 of the installation) back to `Qt5Network.dll`.
 2. Restart Polar FlowSync.
 
+### Qt Version(s)
+
+| FlowSync | OSX      | Windows  | Notes |
+|---------:|:--------:|:--------:|--------|
+|  < 2.6.2 | Qt 5.1.1 | Qt 5.1.1 | |
+|    2.6.2 | Qt 5.1.1 | Qt 5.5.1 | Yes, Polar moved FlowSync for Windows to Qt 5.5.x, but left the OSX version at 5.1.x for the FlowSync 2.6.2 release. |
+
 ## Polar WebSync
 Polar WebSync also uses LGPL Qt libraries for network communications, though it uses Qt 4.6.x instead of Qt 5.1.x.  The same hook process as used above will probably work for WebSync, but as WebSync has built-in support for exporting HRM/GPX files, its a lower priority.
