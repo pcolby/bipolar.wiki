@@ -32,3 +32,7 @@ Indeed, does look promising (for public activities at least).
 Any idea what the second value in each array is?  That is, the `null`, `0`, `0` values after the timestamps?
 
 Pity it does not include any location data... that's the part I'm most interested in exporting.
+
+***
+
+The flow.polar.com site now supports exporting GPX, TCX and CSV files for each activity.
