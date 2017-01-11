@@ -1,4 +1,4 @@
-From the HTML source of https://flow.polar.com/settings/profile
+From the HTML source of https://flow.polar.com/settings/sports
 
 Value|Sport
 -----|-----
@@ -35,7 +35,7 @@ Value|Sport
 34|Crossfit
 35|Golf
 36|Track&amp;field running
-38|Road biking
+38|Road cycling
 39|Soccer
 40|Cricket
 41|Basketball
@@ -69,7 +69,6 @@ Value|Sport
 69|Duathlon
 70|Off-road triathlon
 71|Off-road duathlon
-82|Multisport
 83|Other indoor
 84|Orienteering
 85|Ski orienteering
@@ -93,6 +92,7 @@ Value|Sport
 108|Water skiing
 109|Boxing
 110|Kickboxing
+111|Mobility (dynamic)
 112|Telemark skiing
 113|Backcountry skiing
 114|Gymnastics
@@ -108,12 +108,26 @@ Value|Sport
 124|Modern
 125|Ballroom
 126|Core
+127|Mobility (static)
+128|LES MILLS BODYPUMP
+129|LES MILLS BODYATTACK
+130|LES MILLS BODYCOMBAT
+131|LES MILLS GRIT Cardio
+132|LES MILLS GRIT Strength
+133|LES MILLS GRIT Plyo
+134|LES MILLS SH&#x27;BAM
+135|LES MILLS RPM
+136|LES MILLS BODYJAM
+137|LES MILLS BODYSTEP
+138|LES MILLS SPRINT
+139|LES MILLS BODYVIVE
+140|LES MILLS BODYBALANCE
+141|LES MILLS THE TRIP
+142|LES MILLS CXWORX
 
 Theses appear to correlate with the sport types used in the v2 training-session-create requests.
 
 Hint:
 ```sh
-sed -nre \
-  's|^<option value=([0-9]+)>([^<]+)</option>$|        map.insert(\1, TCX_); // \2|p' profile.html | \
-  sort -k 1.20n -u
+sed -nre 's/\s*sports\[([0-9]+)\].*name:\s+"([^"]+)".*/\1|\2/p' Sport\ profiles\ -\ Polar\ Flow.html | sort -n
 ```
