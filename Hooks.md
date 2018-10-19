@@ -29,6 +29,7 @@ Or see the temporary [install.cmd](../blob/master/hook/qt/install.cmd) script fo
 |  < 2.6.2 | Qt 5.1.1 | Qt 5.1.1 | |
 |    2.6.2 | Qt 5.1.1 | Qt 5.5.1 | Yes, Polar moved FlowSync for Windows to Qt 5.5.x, but left the OSX version at 5.1.x for the FlowSync 2.6.2 release. |
 |    2.6.4 | Qt 5.1.1 | Unreleased | |
+|    3.0.0.1337 | Qt 5.51 | TBD | |
 
 ## Polar WebSync
 Polar WebSync also uses LGPL Qt libraries for network communications, though it uses Qt 4.6.x instead of Qt 5.1.x.  The same hook process as used above will probably work for WebSync, but as WebSync has built-in support for exporting HRM/GPX files, its a lower priority.
