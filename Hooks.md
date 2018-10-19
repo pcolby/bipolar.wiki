@@ -31,5 +31,7 @@ Or see the temporary [install.cmd](../blob/master/hook/qt/install.cmd) script fo
 |    2.6.4 | Qt 5.1.1 | Unreleased | |
 |    3.0.0.1337 | Qt 5.5.1 | Qt 5.5.1 | |
 
+Tip: on Linux, use 7z+7z for pkg, and innoextract+exiftool for exe.
+
 ## Polar WebSync
 Polar WebSync also uses LGPL Qt libraries for network communications, though it uses Qt 4.6.x instead of Qt 5.1.x.  The same hook process as used above will probably work for WebSync, but as WebSync has built-in support for exporting HRM/GPX files, its a lower priority.
