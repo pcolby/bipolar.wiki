@@ -27,9 +27,9 @@ Or see the temporary [install.cmd](../blob/master/hook/qt/install.cmd) script fo
 | FlowSync | OSX      | Windows  | Notes |
 |---------:|:--------:|:--------:|--------|
 |  < 2.6.2 | Qt 5.1.1 | Qt 5.1.1 | |
-|    2.6.2 | Qt 5.1.1 | Qt 5.5.1 | Yes, Polar moved FlowSync for Windows to Qt 5.5.x, but left the OSX version at 5.1.x for the FlowSync 2.6.2 release. |
-|    2.6.4 | Qt 5.1.1 | Unreleased | |
-|    3.0.0.1337 | Qt 5.5.1 | Qt 5.5.1 | |
+|    2.6.2 | Qt 5.1.1 | Qt 5.5.1 msvc100, OpenSSL 1.0.1g | Yes, Polar moved FlowSync for Windows to Qt 5.5.x, but left the OSX version at 5.1.x for the FlowSync 2.6.2 release. |
+|    2.6.4 | Qt 5.1.1 | _Unreleased_ | |
+|    3.0.0.1337 | Qt 5.5.1 | Qt 5.5.1 msvc100, OpenSSL 1.0.2o | |
 
 Tip: on Linux, use 7z+7z for pkg, and innoextract+exiftool for exe.
 
