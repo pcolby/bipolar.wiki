@@ -29,7 +29,7 @@ Or see the temporary [install.cmd](../blob/master/hook/qt/install.cmd) script fo
 |  < 2.6.2 | Qt 5.1.1 | Qt 5.1.1 | |
 |    2.6.2 | Qt 5.1.1 | Qt 5.5.1 msvc100, OpenSSL 1.0.1g | Yes, Polar moved FlowSync for Windows to Qt 5.5.x, but left the OSX version at 5.1.x for the FlowSync 2.6.2 release. Note, Bipolar built the Windows hook against OpenSSL 1.0.2e, since that was the latest (and only) 1.0.x Windows release available at the time. This was the last 2.x release for Windows. |
 |    2.6.4 | Qt 5.1.1 | _Unreleased_ | This was the last 2.x release for OSX |
-|    3.0.0.1337 | Qt 5.5.1 | Qt 5.5.1 msvc100, OpenSSL 1.0.2o | Note, Bipolar built the Windows hook against OpenSSL 1.0.2p, since that was the latest (and only) 1.0.x Windows release available at the time. |
+|    3.0.0.1337 | Qt 5.5.1 | Qt 5.5.1 msvc120, OpenSSL 1.0.2o | Note, Bipolar built the Windows hook against OpenSSL 1.0.2p, since that was the latest (and only) 1.0.x Windows release available at the time. |
 
 Tip: on Linux, use 7z+7z for pkg, and innoextract+exiftool for exe.
 
