@@ -31,6 +31,7 @@ Or see the temporary [install.cmd](../blob/master/hook/qt/install.cmd) script fo
 |    2.6.4 | Qt 5.1.1 i386 | _OSX only release_ | This was the last 2.x release for OSX |
 |    3.0.0.1337 | Qt 5.5.1 x86_64 | Qt 5.5.1 msvc120, OpenSSL 1.0.2o | Note, Bipolar built the Windows hook against OpenSSL 1.0.2p, since that was the latest (and only) 1.0.x Windows release available at the time. |
 |    4.0.11 | Qt 5.15.1 | Qt 5.15.2 msvc2019 (14.26), OpenSSL 1.1.1j | Qt officially releases both msvc2015 and msvc2019 versions; Polar used the 2019 versions. |
+|    4.0.11 | No change | Qt 5.15.12 msvc2019 (14.29), OpenSSL 1.1.1q | Released sometime before 2023-08-03. Same FlowSync version number `4.0.11.0`, but upgraded Qt and OpenSSL on Windows only. |
 
 Tip: on Linux, use 7z+7z for pkg, and innoextract+exiftool for exe.
 
